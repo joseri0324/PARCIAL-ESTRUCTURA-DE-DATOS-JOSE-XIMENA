@@ -6,3 +6,8 @@ class Pedido {
         this.fecha = new Date();
     }
 }
+class ColaPedidos {
+    constructor() {
+        this.items = [];
+    }
+
