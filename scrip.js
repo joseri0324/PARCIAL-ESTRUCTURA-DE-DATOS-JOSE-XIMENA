@@ -34,3 +34,7 @@ class ColaPedidos {
     buscarPorId(id) {
         return this.items.find(p => p.id === id) || null;
     }
+    // Buscar pedido por nombre de cliente
+    buscarPorCliente(cliente) {
+        return this.items.filter(p => p.cliente.toLowerCase().includes(cliente.toLowerCase()));
+    }
