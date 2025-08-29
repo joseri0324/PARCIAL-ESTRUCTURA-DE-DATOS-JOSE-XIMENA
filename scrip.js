@@ -30,4 +30,7 @@ class ColaPedidos {
     ultimoPedido() {
         return this.estaVacia() ? null : this.items[this.items.length - 1];
     }
-    
+    // Buscar pedido por ID
+    buscarPorId(id) {
+        return this.items.find(p => p.id === id) || null;
+    }
