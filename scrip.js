@@ -91,7 +91,7 @@ console.log("===== Simulación de Pedidos =====");
 
 let cola = new ColaPedidos();
 
-// Simular pedidos a lo largo del día
+//  pedidos a lo largo del día
 cola.encolar(new Pedido(1, "Juan"));
 cola.encolar(new Pedido(2, "Maria"));
 cola.encolar(new Pedido(3, "Pedro"));
@@ -103,3 +103,9 @@ console.log("Buscando cliente 'Maria':", cola.buscarPorCliente("Maria"));
 console.log("\nEliminando pedido atendido...");
 cola.desencolar();
 cola.mostrarEstado();
+
+// Medición de rendimiento algoritmo
+console.log("\n===== Análisis de Rendimiento =====");
+medirRendimiento(10);
+medirRendimiento(100);
+medirRendimiento(1000);
