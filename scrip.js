@@ -26,3 +26,8 @@ class ColaPedidos {
     primerPedido() {
         return this.estaVacia() ? null : this.items[0];
     }
+     // Ver último pedido
+    ultimoPedido() {
+        return this.estaVacia() ? null : this.items[this.items.length - 1];
+    }
+    
