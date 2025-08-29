@@ -42,3 +42,15 @@ class ColaPedidos {
     estaVacia() {
         return this.items.length === 0;
     }
+     // Obtener tamaño
+    tamaño() {
+        return this.items.length;
+    }
+
+    // Mostrar estado actual
+    mostrarEstado() {
+        console.log("Pedidos en cola:", this.tamaño());
+        console.log("Primer pedido:", this.primerPedido());
+        console.log("Último pedido:", this.ultimoPedido());
+    }
+}
