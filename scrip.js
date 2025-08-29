@@ -90,3 +90,16 @@ function medirRendimiento(n) {
 console.log("===== Simulación de Pedidos =====");
 
 let cola = new ColaPedidos();
+
+// Simular pedidos a lo largo del día
+cola.encolar(new Pedido(1, "Juan"));
+cola.encolar(new Pedido(2, "Maria"));
+cola.encolar(new Pedido(3, "Pedro"));
+cola.mostrarEstado();
+
+console.log("\nBuscando pedido ID=2:", cola.buscarPorId(2));
+console.log("Buscando cliente 'Maria':", cola.buscarPorCliente("Maria"));
+
+console.log("\nEliminando pedido atendido...");
+cola.desencolar();
+cola.mostrarEstado();
