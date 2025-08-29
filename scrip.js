@@ -38,3 +38,7 @@ class ColaPedidos {
     buscarPorCliente(cliente) {
         return this.items.filter(p => p.cliente.toLowerCase().includes(cliente.toLowerCase()));
     }
+    // Verificar si la cola está vacía
+    estaVacia() {
+        return this.items.length === 0;
+    }
