@@ -76,3 +76,12 @@ function medirRendimiento(n) {
     // Buscar un pedido
     cola.buscarPorId(Math.floor(n / 2));
     cola.buscarPorCliente("Cliente" + Math.floor(n / 3));
+
+      // Eliminar todos los pedidos
+    while (!cola.estaVacia()) {
+        cola.desencolar();
+    }
+
+    let fin = performance.now();
+    console.log(`Tiempo con ${n} pedidos: ${(fin - inicio).toFixed(4)} ms`);
+}
