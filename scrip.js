@@ -84,4 +84,9 @@ function medirRendimiento(n) {
 
     let fin = performance.now();
     console.log(`Tiempo con ${n} pedidos: ${(fin - inicio).toFixed(4)} ms`);
-}
+} 
+
+// se imprime en consola y se crea una variable llamada cola
+console.log("===== Simulación de Pedidos =====");
+
+let cola = new ColaPedidos();
