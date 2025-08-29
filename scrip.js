@@ -67,3 +67,12 @@ function medirRendimiento(n) {
     let cola = new ColaPedidos();
 
     let inicio = performance.now();
+
+    // Insertar N pedidos y se realiza un for 
+    for (let i = 0; i < n; i++) {
+        cola.encolar(new Pedido(i, "Cliente" + i));
+    }
+
+    // Buscar un pedido
+    cola.buscarPorId(Math.floor(n / 2));
+    cola.buscarPorCliente("Cliente" + Math.floor(n / 3));
