@@ -54,3 +54,16 @@ class ColaPedidos {
         console.log("Último pedido:", this.ultimoPedido());
     }
 }
+
+
+// Se realiza una constante para la simulacion y las pruebas
+
+
+const { performance } = require("perf_hooks");
+
+// se agrega una funcion para medir el rendimiento
+
+function medirRendimiento(n) {
+    let cola = new ColaPedidos();
+
+    let inicio = performance.now();
